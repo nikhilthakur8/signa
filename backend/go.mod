@@ -1,6 +1,6 @@
 module github.com/nikhilthakur8/signa/backend
 
-go 1.25.3
+go 1.25.0
 
 require go.mongodb.org/mongo-driver v1.17.4
 
